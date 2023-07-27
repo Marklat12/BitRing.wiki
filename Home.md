@@ -1,0 +1,2 @@
+Welcome to the BitRing wiki!
+BitRing is a ring-sized hardware wallet! It's a simple and stylish way to keep your crypto wallet with you at all times. The ring comes with an EAL security chip for added protection, making it both secure and convenient for on-the-go access to your cryptocurrencies.
